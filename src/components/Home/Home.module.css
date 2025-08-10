@@ -1,0 +1,76 @@
+.home {
+  padding: 0px 20px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+td,
+th {
+  padding: 5px;
+  font-weight: 500;
+}
+thead {
+  border-bottom: 1px solid #ccc;
+}
+tbody tr {
+  border-bottom: 1px solid #ccc;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+.tableId {
+  width: 10%;
+}
+.tableName {
+  width: 50%;
+}
+.tableActive {
+  width: 20%;
+}
+.tableActions {
+  width: 20%;
+}
+.active {
+  background-color: #def2e7;
+  padding: 4px 10px;
+  border-radius: 8px;
+  color: #65c382;
+  text-decoration: none;
+}
+.delete {
+  border: none;
+  color: red;
+  background-color: white;
+}
+.addButton {
+  background-color: #def2e7;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: #65c382;
+  text-decoration: none;
+}
+.navigation {
+  padding: 10px;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  gap: 15px;
+}
+.select {
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+.arrowButton {
+    border: none;
+    background-color: white;
+    font-weight: 700;
+}
